@@ -1,1 +1,1 @@
-Welcome to the dol-hwd-foh wiki!
+Welcome to the dol-whd-foh wiki!
